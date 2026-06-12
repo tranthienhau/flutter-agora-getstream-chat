@@ -5,6 +5,17 @@ one-to-many broadcasting) with **Agora RTC** (1:1 voice & video, group voice
 rooms). Companion stack to KMP / Go backend / Supabase / Firebase / Cloudinary
 projects.
 
+## Demo
+
+Real captures from the running app on the iOS Simulator (not mockups). See
+[FLOW.md](FLOW.md) for how they were generated.
+
+| Channels | Chat | Broadcast |
+| --- | --- | --- |
+| ![Channels](screenshots/01-channels.png) | ![Chat](screenshots/02-chat.png) | ![Broadcast](screenshots/03-broadcast.png) |
+
+![Demo](screenshots/demo.gif)
+
 ## Stack
 
 - Flutter + Dart
